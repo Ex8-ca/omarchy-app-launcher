@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "id": "ex8.app-launcher",
+  "name": "App Launcher",
+  "version": "1.0.0",
+  "author": "Ex8-ca",
+  "description": "Folder-based app launcher with frequent apps and category groups",
+  "kinds": ["overlay", "bar-widget"],
+  "keepLoaded": true,
+  "entryPoints": {
+    "overlay": "Launcher.qml",
+    "barWidget": "BarWidget.qml"
+  },
+  "barWidget": {
+    "displayName": "App Launcher",
+    "description": "Opens the folder-based app launcher",
+    "category": "Apps",
+    "allowMultiple": false,
+    "defaultSection": "left"
+  }
+}
